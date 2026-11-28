@@ -1,0 +1,100 @@
+{
+  "anymatix/beach-towel.json": [
+    {
+      "item": "ea3a58dc-9309-4462-8be1-0a832347b1cf",
+      "hash": "f8dc3faf5af6ef98188d8df12c1856d383b4117dcd3b5fbd9001eb97ed5dce86",
+      "type": "image"
+    }
+  ],
+  "anymatix/bike-repair.json": [
+    {
+      "item": "6257c569-9b1b-4036-859b-feec0049d979",
+      "hash": "8886bcb0879843f7505f66431a331ede8f0ab421d5a2d32029e3610e023cc441",
+      "type": "image"
+    }
+  ],
+  "anymatix/birthday-candles.json": [
+    {
+      "item": "0f5be2ad-1085-417a-b2e9-ecda6668021d",
+      "hash": "82391e31d670b9921e5235ab1e0b8c1a1c52992e7302cdb1f89f9ebe2e58365f",
+      "type": "image"
+    }
+  ],
+  "anymatix/bus-stop.json": [
+    {
+      "item": "b525afaf-d788-4be4-b1e9-53cdb381d1c9",
+      "hash": "8b22d23b6123313380672515a1efe28d300fc2aa10925321d5baee64108d5894",
+      "type": "image"
+    }
+  ],
+  "anymatix/corner-caf.json": [
+    {
+      "item": "df57b04a-ff8a-4ab7-aa0b-a7de1780f8ea",
+      "hash": "6ff58d20ac3438485376e561b7d7b5740330071dc17aff7f812bdb58f4ef13d3",
+      "type": "image"
+    }
+  ],
+  "anymatix/corner-shop.json": [
+    {
+      "item": "fc5bf43c-063a-4cb9-b3f1-488e2e21a7c8",
+      "hash": "717732d390e94fe4703225465cc94d82b9f316fe00478ea08eb47e2fa88d2a5b",
+      "type": "image"
+    }
+  ],
+  "anymatix/dog-in-the-car.json": [
+    {
+      "item": "cfe9ef3b-deb9-466f-ae13-bb56815721e0",
+      "hash": "0a8f7370d3fe1bf06802cd47ed61e26ef6c0fc46615bc258b807da18971c53e5",
+      "type": "image"
+    }
+  ],
+  "anymatix/late-shift.json": [
+    {
+      "item": "2ab7d181-4b75-48a4-ae94-80705919ae52",
+      "hash": "8ee5077fb629caebad6271f7209067462f3d6a9b21ffe50b37aaeb2f686d60f1",
+      "type": "image"
+    }
+  ],
+  "anymatix/laundromat.json": [
+    {
+      "item": "78243087-8e1d-44ea-97fc-35422c52119d",
+      "hash": "27adcc8f47785de51932e0f8f6655963734610fa07c33e978899a34613caff63",
+      "type": "image"
+    }
+  ],
+  "anymatix/market-stall.json": [
+    {
+      "item": "ee8f6ff5-a34e-42d2-8eb8-f5fd024c11d5",
+      "hash": "0303391618457a5d91c68eacae7c57de26f3ca6b14977bc9190308be70296782",
+      "type": "image"
+    }
+  ],
+  "anymatix/moving-day.json": [
+    {
+      "item": "aabba5ca-80e5-4104-8a84-36d2696340ca",
+      "hash": "7d952b85f55fd178889594f63d14f10410162a71530cae764a7a0a93a76e5934",
+      "type": "image"
+    }
+  ],
+  "anymatix/rooftop-dinner.json": [
+    {
+      "item": "a7b7fb50-7a0b-44de-8307-c89a4aa1b6f8",
+      "hash": "db852a5a2c7027fbb22b06efdbcfc806499bc6a8d63dfec652da2a14e11e7fda",
+      "type": "image"
+    }
+  ],
+  "anymatix/snow-day.json": [
+    {
+      "item": "5dcf6f34-ba2f-4349-8828-f13d2b9df116",
+      "hash": "c364cac6356d093a6255959c600ad5995da8ec7dd163ebd79f601050d0871d6b",
+      "type": "image"
+    }
+  ],
+  "anymatix/train-window.json": [
+    {
+      "item": "7283f026-c703-4e05-bedd-d3a723def71e",
+      "hash": "7f2ceeb1819b16e03294770fa6af0aac9e89f85abe7ea188b73b7990ab5dca7f",
+      "type": "image"
+    }
+  ]
+}
