@@ -1,15 +1,5 @@
-# Anymatix BYOM — Bring Your Own Magic
+# Real life
 
-Share workflow collections with the Anymatix community.
+Everyday snapshots: bus stops and birthday candles, laundromats and market stalls, moving day and snow day. Every picture is made with Moss Image.
 
-Place your workflow JSON files in the `anymatix/` folder. The Anymatix app imports only those files — nothing else runs automatically.
-
-See [PROGRAMMING_MANUAL.md](./PROGRAMMING_MANUAL.md) for a plain-language guide.
-
-## Quick start
-
-1. Fork this repository on GitHub.
-2. Edit or add files under `anymatix/*.json`.
-3. Other users discover your fork in Anymatix → Collections → Community Collections → **Follow**.
-
-Official Anymatix collections ship inside the app. This repository is the template for **community** collections.
+Every picture here is a card you can open, run and change in [Anymatix](https://anymatix.com). Follow the collection in Anymatix → Collections → Discover.
