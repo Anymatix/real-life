@@ -5,7 +5,7 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "A phone snapshot of friends at the beach: a young woman in a bikini laughing as she shakes water from her hair, a young man in swim shorts holding a volleyball, bright midday sun, no text.",
+          "immediate": "A phone snapshot of friends at the beach: a woman in a bikini laughing as she shakes water from her hair, a man in swim shorts holding a volleyball, bright midday sun, no text.",
           "type": "text"
         }
       },
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795950281124,
+  "mtime": 1795958798339,
   "external": true,
   "sortMtime": 1795950266954
 }

@@ -5,11 +5,12 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "An everyday photo at a Saturday market, a young man selling tomatoes and peppers from wooden crates, a chalkboard price sign that reads \"2 KG 3 EURO\", morning shade under a striped awning.",
+          "immediate": "An everyday photo at a morning market, a man selling tomatoes and peppers from wooden crates, a small chalkboard price sign that reads only \"3 EURO\" in big chalk letters, morning shade under a striped awning. Plain wooden crates with no writing on them.",
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
     "f6bb2a4d-1feb-4035-b5ed-0e4bba01c7a6": {
       "name": "Negative Prompt",
@@ -20,18 +21,20 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
     "9dc71634-93a7-4a65-9298-a99751eb6cbe": {
       "name": "Seed",
       "label": "config",
       "expression": {
         "value": {
-          "immediate": "1014303475",
+          "immediate": "90210",
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
     "3dac109a-7bbc-4cbb-a3c9-63008a7c8ed8": {
       "name": "Fast",
@@ -46,7 +49,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
     "ecc5c82b-3de4-4a30-ba04-40aa04cda374": {
       "name": "Resolution",
@@ -77,7 +81,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
     "7a32ebb6-942f-4955-b0f8-da4f27704070": {
       "name": "Use LoRA",
@@ -91,7 +96,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
     "2f191b76-8971-4d47-9838-db39a91edb58": {
       "name": "LoRA URL",
@@ -108,7 +114,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
     "7af98e69-a802-4967-802f-889404ca19d9": {
       "name": "LoRA Strength",
@@ -119,7 +126,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
     "3c3dee10-e39d-492c-b0cc-8739a4dce5e6": {
       "name": "Replace trigger words",
@@ -131,7 +139,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
     "2cbe3809-a1ef-4a67-851c-a835a7518c03": {
       "name": "Model",
@@ -147,7 +156,8 @@
           "type": "url/diffusion_model"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
     "f86114f0-8612-4a60-983e-a3bef683d9d3": {
       "name": "Fast LoRA",
@@ -163,7 +173,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
     "9527676e-5ede-4b17-bc60-52da1d0639e2": {
       "name": "Text Encoder",
@@ -179,7 +190,8 @@
           "type": "url/text_encoders"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
     "04855a72-e5d2-4103-86f5-f98008703776": {
       "name": "VAE",
@@ -195,7 +207,8 @@
           "type": "url/vae"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
     "ee8f6ff5-a34e-42d2-8eb8-f5fd024c11d5": {
       "name": "Image",
@@ -227,7 +240,8 @@
           "vae": "04855a72-e5d2-4103-86f5-f98008703776"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     }
   },
   "name": "Market stall",
@@ -240,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795851473968,
+  "mtime": 1795958873716,
   "external": true,
   "sortMtime": 1795851467525
 }

@@ -5,7 +5,7 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "An amateur photo of a young nurse in blue scrubs on a break, sitting on a bench outside a hospital at sunrise with a sandwich and a coffee, tired but smiling, warm early light.",
+          "immediate": "An amateur photo of a nurse in blue scrubs on a break, sitting on a bench outside a hospital at sunrise with a sandwich and a coffee, tired but smiling, warm early light.",
           "type": "text"
         }
       },
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795950348017,
+  "mtime": 1795958778601,
   "external": true,
   "sortMtime": 1795851470848
 }

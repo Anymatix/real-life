@@ -5,7 +5,7 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "An amateur photo of a handsome young man without a shirt waxing his surfboard on the sand at sunrise, tanned skin, the sea behind him, candid.",
+          "immediate": "An amateur photo of a handsome man without a shirt waxing his surfboard on the sand at sunrise, tanned skin, the sea behind him, candid. He rubs a small bar of surf wax on the board with one hand, nothing else on the sand.",
           "type": "text"
         }
       },
@@ -29,7 +29,7 @@
       "label": "config",
       "expression": {
         "value": {
-          "immediate": "1971267354",
+          "immediate": "515151",
           "type": "seed"
         }
       },
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795950351921,
+  "mtime": 1795958855540,
   "external": true,
   "sortMtime": 1795950282056
 }

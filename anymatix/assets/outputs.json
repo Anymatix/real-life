@@ -9,21 +9,42 @@
   "anymatix/beach-volleyball.json": [
     {
       "item": "9412da54-536d-403e-b9c6-20e667993528",
-      "hash": "1f048648f4182f246298f41065687d03a74167b0bfb2085114924be697a62d8f",
+      "hash": "2ee68015f0c3c7b99873bf988f10758737a5d90e29a774132fbc9ed7344e732c",
+      "type": "image"
+    }
+  ],
+  "anymatix/bike-repair.json": [
+    {
+      "item": "6257c569-9b1b-4036-859b-feec0049d979",
+      "hash": "8886bcb0879843f7505f66431a331ede8f0ab421d5a2d32029e3610e023cc441",
+      "type": "image"
+    }
+  ],
+  "anymatix/birthday-candles.json": [
+    {
+      "item": "0f5be2ad-1085-417a-b2e9-ecda6668021d",
+      "hash": "82391e31d670b9921e5235ab1e0b8c1a1c52992e7302cdb1f89f9ebe2e58365f",
       "type": "image"
     }
   ],
   "anymatix/bus-stop.json": [
     {
       "item": "b525afaf-d788-4be4-b1e9-53cdb381d1c9",
-      "hash": "8b22d23b6123313380672515a1efe28d300fc2aa10925321d5baee64108d5894",
+      "hash": "1e7195a985bc3b3ad34925afa956ce7ab0b60e6ab2e8e63155e631937ff3fb94",
       "type": "image"
     }
   ],
   "anymatix/corner-caf.json": [
     {
       "item": "df57b04a-ff8a-4ab7-aa0b-a7de1780f8ea",
-      "hash": "6ff58d20ac3438485376e561b7d7b5740330071dc17aff7f812bdb58f4ef13d3",
+      "hash": "edc5dd63c7879a26bfc81a91d92f58f45335bf3ce80ab2c2224f30525c44da5e",
+      "type": "image"
+    }
+  ],
+  "anymatix/corner-shop.json": [
+    {
+      "item": "fc5bf43c-063a-4cb9-b3f1-488e2e21a7c8",
+      "hash": "717732d390e94fe4703225465cc94d82b9f316fe00478ea08eb47e2fa88d2a5b",
       "type": "image"
     }
   ],
@@ -37,56 +58,63 @@
   "anymatix/late-shift.json": [
     {
       "item": "2ab7d181-4b75-48a4-ae94-80705919ae52",
-      "hash": "c73ae3dd1e5fa3629c3538d52d26e75d700718c2e1bbe2d2ecd5fd44b0355932",
+      "hash": "a97c74e9fb11438b608190612b36f0b4a6b0ab4561e5719636bafb5ec83ed5fb",
       "type": "image"
     }
   ],
   "anymatix/laundromat.json": [
     {
       "item": "78243087-8e1d-44ea-97fc-35422c52119d",
-      "hash": "27adcc8f47785de51932e0f8f6655963734610fa07c33e978899a34613caff63",
+      "hash": "57e0c338fd8e53611b6b3e980f01ef5346bd569906ce5149318c78571bcbf2cb",
       "type": "image"
     }
   ],
   "anymatix/market-stall.json": [
     {
       "item": "ee8f6ff5-a34e-42d2-8eb8-f5fd024c11d5",
-      "hash": "0303391618457a5d91c68eacae7c57de26f3ca6b14977bc9190308be70296782",
+      "hash": "b7516c49e6210e9b1ba557a134958ac9eac7b77176c77d678fc6b1c0d094a249",
       "type": "image"
     }
   ],
   "anymatix/moving-day.json": [
     {
       "item": "aabba5ca-80e5-4104-8a84-36d2696340ca",
-      "hash": "7d952b85f55fd178889594f63d14f10410162a71530cae764a7a0a93a76e5934",
+      "hash": "da56ec4b652eb00f67878b891d07d08cd476e90270f170359bdc2676e1cebc1b",
       "type": "image"
     }
   ],
   "anymatix/promenade-bike.json": [
     {
       "item": "2fee40e5-f4ec-4e99-a9c9-c8d1fd803fd9",
-      "hash": "e3db99f075d8d939c151911654cb0268544b73253681fe45b640e6dfd3eaa92a",
+      "hash": "b45c63aa9440a0c18e81f7d0b0d5b1572eff2991836d0c6ac01dd26146b1377f",
       "type": "image"
     }
   ],
   "anymatix/rooftop-dinner.json": [
     {
       "item": "a7b7fb50-7a0b-44de-8307-c89a4aa1b6f8",
-      "hash": "db852a5a2c7027fbb22b06efdbcfc806499bc6a8d63dfec652da2a14e11e7fda",
+      "hash": "d9124e472450ec7e9a3b574ecb30167f8a3e4656febe37deaa6458d341e697d7",
+      "type": "image"
+    }
+  ],
+  "anymatix/snow-day.json": [
+    {
+      "item": "5dcf6f34-ba2f-4349-8828-f13d2b9df116",
+      "hash": "c364cac6356d093a6255959c600ad5995da8ec7dd163ebd79f601050d0871d6b",
       "type": "image"
     }
   ],
   "anymatix/surfboard-at-sunrise.json": [
     {
       "item": "d8baae24-8a52-43e2-a1cb-f48c1cd758db",
-      "hash": "eb39663005add6eff247df34567cb87c122903e7c532014f0f601d3ad3476452",
+      "hash": "e858420f303cdc488af6c6fd898657d70f5c0a93eb7d3142f28a5a8df578417e",
       "type": "image"
     }
   ],
   "anymatix/train-window.json": [
     {
       "item": "7283f026-c703-4e05-bedd-d3a723def71e",
-      "hash": "7f2ceeb1819b16e03294770fa6af0aac9e89f85abe7ea188b73b7990ab5dca7f",
+      "hash": "3954469895891913edca3f12e1bc9fa235592e7f0e14ee126509b6264e29ef71",
       "type": "image"
     }
   ]

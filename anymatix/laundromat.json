@@ -5,11 +5,12 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "A phone photo of a young woman sitting on a bench in a laundromat at night, reading a magazine while the dryers spin behind her, buzzing fluorescent light, a sign reading \"NO DYEING\" on the wall, candid.",
+          "immediate": "A phone photo of a woman sitting on a bench in a laundromat at night, reading a magazine while the dryers spin behind her, buzzing fluorescent light, a sign reading \"NO DYEING\" on the wall, candid.",
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
     "78843be9-00b7-42fc-b7d7-8461f460362c": {
       "name": "Negative Prompt",
@@ -20,7 +21,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
     "fca3a051-8c4d-4df7-bb6b-16059c002017": {
       "name": "Seed",
@@ -31,7 +33,8 @@
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
     "ba95145b-809c-496d-97b3-018eed316b24": {
       "name": "Fast",
@@ -46,7 +49,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
     "ae032e2c-1fb6-4d7d-8306-557d353bfd3c": {
       "name": "Resolution",
@@ -77,7 +81,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
     "8e88ee2f-4c13-43ba-88c8-083f64a02768": {
       "name": "Use LoRA",
@@ -91,7 +96,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
     "8423ad0c-ac7d-4113-9ee3-2a05c913eca0": {
       "name": "LoRA URL",
@@ -108,7 +114,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
     "92a945e1-7f47-46c1-a034-ce6b39a3810b": {
       "name": "LoRA Strength",
@@ -119,7 +126,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
     "29d216b9-2c95-481e-99f4-121b37fd637d": {
       "name": "Replace trigger words",
@@ -131,7 +139,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
     "ff70c720-15f5-448e-89ff-82cb12e72d68": {
       "name": "Model",
@@ -147,7 +156,8 @@
           "type": "url/diffusion_model"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
     "53ab554c-ea2d-4cf5-a4ba-366bc12ad6cf": {
       "name": "Fast LoRA",
@@ -163,7 +173,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
     "bc4cec56-2d05-41f6-b6b0-5633d817a8ad": {
       "name": "Text Encoder",
@@ -179,7 +190,8 @@
           "type": "url/text_encoders"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
     "06429aa5-8517-41c2-9cb6-b5985a41ad32": {
       "name": "VAE",
@@ -195,7 +207,8 @@
           "type": "url/vae"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
     "78243087-8e1d-44ea-97fc-35422c52119d": {
       "name": "Image",
@@ -227,7 +240,8 @@
           "vae": "06429aa5-8517-41c2-9cb6-b5985a41ad32"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     }
   },
   "name": "Laundromat",
@@ -240,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795851467024,
+  "mtime": 1795958765975,
   "external": true,
   "sortMtime": 1795851460608
 }

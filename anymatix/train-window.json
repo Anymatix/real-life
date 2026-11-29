@@ -5,11 +5,12 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "A casual phone photo taken from a train seat, a young woman asleep against the window with her scarf as a pillow, green countryside rushing past, soft afternoon light, slightly grainy.",
+          "immediate": "A casual phone photo taken from a train seat, a woman asleep against the window with her scarf as a pillow, green countryside rushing past, soft afternoon light, slightly grainy.",
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
     "590cf29e-0ab2-4fc1-87ec-4b0fbcc63760": {
       "name": "Negative Prompt",
@@ -20,7 +21,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
     "66b882b8-2348-4ca7-b9be-b2616a516ac4": {
       "name": "Seed",
@@ -31,7 +33,8 @@
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
     "269a381b-12db-4173-8758-4d5ad736e614": {
       "name": "Fast",
@@ -46,7 +49,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
     "43746f69-cd47-46b8-8051-5821de58aa9c": {
       "name": "Resolution",
@@ -77,7 +81,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
     "a66e3ff1-66d2-4f27-b950-976f8dfa7604": {
       "name": "Use LoRA",
@@ -91,7 +96,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
     "c345afd1-3888-4f5f-b927-eae5cb1d3258": {
       "name": "LoRA URL",
@@ -108,7 +114,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
     "748ddabd-0e28-48e4-9ae3-7df490a576f2": {
       "name": "LoRA Strength",
@@ -119,7 +126,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
     "0479396a-4796-4dd8-8ba1-c2e5b4f5a61d": {
       "name": "Replace trigger words",
@@ -131,7 +139,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
     "1d0d22bd-193b-46cb-b7ad-c25e851f8c9d": {
       "name": "Model",
@@ -147,7 +156,8 @@
           "type": "url/diffusion_model"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
     "18e42ce2-3abc-449e-b444-d03b713ceb19": {
       "name": "Fast LoRA",
@@ -163,7 +173,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
     "58e09a5a-3430-4ce2-ae58-e8670271916d": {
       "name": "Text Encoder",
@@ -179,7 +190,8 @@
           "type": "url/text_encoders"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
     "00febfb7-1ecd-41f1-ac55-c24fc3bc4e4d": {
       "name": "VAE",
@@ -195,7 +207,8 @@
           "type": "url/vae"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
     "7283f026-c703-4e05-bedd-d3a723def71e": {
       "name": "Image",
@@ -227,7 +240,8 @@
           "vae": "00febfb7-1ecd-41f1-ac55-c24fc3bc4e4d"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     }
   },
   "name": "Train window",
@@ -240,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795851452425,
+  "mtime": 1795958753080,
   "external": true,
   "sortMtime": 1795851445275
 }
