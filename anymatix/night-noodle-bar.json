@@ -1,18 +1,18 @@
 {
   "elements": {
-    "aa8cb547-90c1-4627-8486-65db6e1ea378": {
+    "c9a960f9-54c2-46d4-b3dd-497184490a0f": {
       "name": "Prompt",
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "A casual phone photo of a small dinner on a city rooftop at dusk, string lights, mismatched chairs, pasta in a big bowl, two women raising glasses of water and laughing, warm and slightly blurry.",
+          "immediate": "A phone photo of a man in his fifties in a work jacket eating noodles alone at the counter of a small noodle bar late at night, steam rising from the bowl, buzzing fluorescent light, a tired content look, the dark street outside the window, no text anywhere.",
           "type": "text"
         }
       },
       "folded": true,
       "sortMtime": 1
     },
-    "caf4fdce-58db-4606-bd62-c699a1cb774e": {
+    "5bb9ad1e-1a30-40ec-96a2-0161b3ef1022": {
       "name": "Negative Prompt",
       "label": "config",
       "expression": {
@@ -24,19 +24,19 @@
       "folded": true,
       "sortMtime": 2
     },
-    "6c4453f1-d3d2-46be-a490-2457b4bf6f43": {
+    "36a85754-a8df-41e8-be9b-c71fd1fda8bc": {
       "name": "Seed",
       "label": "config",
       "expression": {
         "value": {
-          "immediate": "1014303475",
+          "immediate": "4242",
           "type": "seed"
         }
       },
       "folded": true,
       "sortMtime": 3
     },
-    "904aac79-2b27-4b34-ba52-b74155815e78": {
+    "b67d794c-8503-49f7-858d-d1e82a820216": {
       "name": "Fast",
       "label": "config",
       "description": "Four steps with the distilled LoRA; off runs the full fifty.",
@@ -52,7 +52,7 @@
       "folded": true,
       "sortMtime": 4
     },
-    "e1e24938-ca50-4694-bd37-e9aba4b790b4": {
+    "2c7469e4-09f6-4e93-ae02-84d0acd45d82": {
       "name": "Resolution",
       "label": "config",
       "tags": [
@@ -84,7 +84,7 @@
       "folded": true,
       "sortMtime": 5
     },
-    "1dfee52d-a440-4e35-9f14-e3f19ba896b6": {
+    "5d8dfd39-c528-4e52-900a-3650324fe756": {
       "name": "Use LoRA",
       "label": "config",
       "tags": [
@@ -99,7 +99,7 @@
       "folded": true,
       "sortMtime": 6
     },
-    "c026d950-1ddc-45d5-99f2-ec0d202318db": {
+    "1b5d45ff-80b9-4584-bc4e-f7f0a5fc9593": {
       "name": "LoRA URL",
       "label": "basic",
       "tags": [
@@ -117,7 +117,7 @@
       "folded": true,
       "sortMtime": 7
     },
-    "5253d7d9-3922-459c-bb6f-d15d839d4b9c": {
+    "3a78bf4e-d22c-4843-a911-036b2a367211": {
       "name": "LoRA Strength",
       "label": "config",
       "expression": {
@@ -129,7 +129,7 @@
       "folded": true,
       "sortMtime": 8
     },
-    "9b857d19-591d-4c95-bd10-9279c28d374f": {
+    "0754db6b-e060-4cb0-9844-d9333a772cf1": {
       "name": "Replace trigger words",
       "label": "config",
       "description": "Leave empty to use the model's own trigger words.",
@@ -142,7 +142,7 @@
       "folded": true,
       "sortMtime": 9
     },
-    "2458f261-1803-44bc-b9af-834e8390d242": {
+    "e3a98541-3554-429c-acbc-85c33d17f1a7": {
       "name": "Model",
       "label": "hidden",
       "tags": [
@@ -159,7 +159,7 @@
       "folded": true,
       "sortMtime": 10
     },
-    "508afbd7-5bb9-47f7-9e30-0be76bcad74f": {
+    "48de747b-089c-48dc-ac99-0ab6b4fed1a8": {
       "name": "Fast LoRA",
       "label": "hidden",
       "tags": [
@@ -176,7 +176,7 @@
       "folded": true,
       "sortMtime": 11
     },
-    "3bc4253b-4806-4f35-b6db-5962bf0994e2": {
+    "88c44663-15a5-4a1c-9f96-5f7baeb36c7f": {
       "name": "Text Encoder",
       "label": "hidden",
       "tags": [
@@ -193,7 +193,7 @@
       "folded": true,
       "sortMtime": 12
     },
-    "47365b46-0c95-416f-987f-2912b62d9dfe": {
+    "97eb99d3-38f2-4bdf-be82-f13c2857b64d": {
       "name": "VAE",
       "label": "hidden",
       "tags": [
@@ -210,7 +210,7 @@
       "folded": true,
       "sortMtime": 13
     },
-    "a7b7fb50-7a0b-44de-8307-c89a4aa1b6f8": {
+    "f0f229ec-4c5a-4f36-9f48-2ebb0804b502": {
       "name": "Image",
       "tags": [
         "view:output"
@@ -218,33 +218,33 @@
       "expression": {
         "method": "#library/engines/moss-image@1",
         "args": {
-          "prompt": "aa8cb547-90c1-4627-8486-65db6e1ea378",
-          "negative-prompt": "caf4fdce-58db-4606-bd62-c699a1cb774e",
-          "seed": "6c4453f1-d3d2-46be-a490-2457b4bf6f43",
-          "fast": "904aac79-2b27-4b34-ba52-b74155815e78",
+          "prompt": "c9a960f9-54c2-46d4-b3dd-497184490a0f",
+          "negative-prompt": "5bb9ad1e-1a30-40ec-96a2-0161b3ef1022",
+          "seed": "36a85754-a8df-41e8-be9b-c71fd1fda8bc",
+          "fast": "b67d794c-8503-49f7-858d-d1e82a820216",
           "width": {
-            "id": "e1e24938-ca50-4694-bd37-e9aba4b790b4",
+            "id": "2c7469e4-09f6-4e93-ae02-84d0acd45d82",
             "slot": "width"
           },
           "height": {
-            "id": "e1e24938-ca50-4694-bd37-e9aba4b790b4",
+            "id": "2c7469e4-09f6-4e93-ae02-84d0acd45d82",
             "slot": "height"
           },
-          "use-lora": "1dfee52d-a440-4e35-9f14-e3f19ba896b6",
-          "lora-url": "c026d950-1ddc-45d5-99f2-ec0d202318db",
-          "lora-strength": "5253d7d9-3922-459c-bb6f-d15d839d4b9c",
-          "replace-trigger-words": "9b857d19-591d-4c95-bd10-9279c28d374f",
-          "model": "2458f261-1803-44bc-b9af-834e8390d242",
-          "fast-lora": "508afbd7-5bb9-47f7-9e30-0be76bcad74f",
-          "text-encoder": "3bc4253b-4806-4f35-b6db-5962bf0994e2",
-          "vae": "47365b46-0c95-416f-987f-2912b62d9dfe"
+          "use-lora": "5d8dfd39-c528-4e52-900a-3650324fe756",
+          "lora-url": "1b5d45ff-80b9-4584-bc4e-f7f0a5fc9593",
+          "lora-strength": "3a78bf4e-d22c-4843-a911-036b2a367211",
+          "replace-trigger-words": "0754db6b-e060-4cb0-9844-d9333a772cf1",
+          "model": "e3a98541-3554-429c-acbc-85c33d17f1a7",
+          "fast-lora": "48de747b-089c-48dc-ac99-0ab6b4fed1a8",
+          "text-encoder": "88c44663-15a5-4a1c-9f96-5f7baeb36c7f",
+          "vae": "97eb99d3-38f2-4bdf-be82-f13c2857b64d"
         }
       },
       "folded": true,
       "sortMtime": 14
     }
   },
-  "name": "Rooftop dinner",
+  "name": "Night noodle bar",
   "tags": [
     "base:moss-image",
     "is:simple"
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795958785045,
+  "mtime": 1795959184837,
   "external": true,
-  "sortMtime": 1795851474448
+  "sortMtime": 1795959173116
 }

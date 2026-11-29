@@ -5,7 +5,7 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "A phone photo of a woman sitting on a bench in a laundromat at night, reading a magazine while the dryers spin behind her, buzzing fluorescent light, a sign reading \"NO DYEING\" on the wall, candid.",
+          "immediate": "A phone photo of a woman sitting on a plastic chair in a laundromat at night, facing the camera, reading a magazine on her lap, the row of dryers spinning behind her, buzzing fluorescent light, a single shopping bag at her feet, no text anywhere.",
           "type": "text"
         }
       },
@@ -29,7 +29,7 @@
       "label": "config",
       "expression": {
         "value": {
-          "immediate": "1014303475",
+          "immediate": "60606",
           "type": "seed"
         }
       },
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795958765975,
+  "mtime": 1795959177951,
   "external": true,
   "sortMtime": 1795851460608
 }

@@ -37,14 +37,14 @@
   "anymatix/late-shift.json": [
     {
       "item": "2ab7d181-4b75-48a4-ae94-80705919ae52",
-      "hash": "a97c74e9fb11438b608190612b36f0b4a6b0ab4561e5719636bafb5ec83ed5fb",
+      "hash": "c31455221a5122860132bcdb56596978591244f29c8866669c3026c94fc66f38",
       "type": "image"
     }
   ],
   "anymatix/laundromat.json": [
     {
       "item": "78243087-8e1d-44ea-97fc-35422c52119d",
-      "hash": "57e0c338fd8e53611b6b3e980f01ef5346bd569906ce5149318c78571bcbf2cb",
+      "hash": "01b5d2059e6bcd98bf205de9bf4d4a4d41cebff9833d8c582f567b9cf218a27e",
       "type": "image"
     }
   ],
@@ -59,6 +59,20 @@
     {
       "item": "aabba5ca-80e5-4104-8a84-36d2696340ca",
       "hash": "da56ec4b652eb00f67878b891d07d08cd476e90270f170359bdc2676e1cebc1b",
+      "type": "image"
+    }
+  ],
+  "anymatix/night-bus.json": [
+    {
+      "item": "e790756c-8ea4-4a75-8408-32d008a41977",
+      "hash": "1a679e6d26fd538747832394d0554d26781b05c3bc42ea059b10902b9152c022",
+      "type": "image"
+    }
+  ],
+  "anymatix/night-noodle-bar.json": [
+    {
+      "item": "f0f229ec-4c5a-4f36-9f48-2ebb0804b502",
+      "hash": "f3bc70d86a75dda2e2900e0574e55f453d8b04600ad2c54d1efda5a153e2cec1",
       "type": "image"
     }
   ],

@@ -1,18 +1,18 @@
 {
   "elements": {
-    "3ab59c9c-6492-4c13-8b2f-5853e7fe232f": {
+    "fda235f7-7f10-49d4-9193-ef47ebd391c5": {
       "name": "Prompt",
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "An amateur photo of a handsome man without a shirt waxing his surfboard on the sand at sunrise, tanned skin, the sea behind him, candid. He rubs a small bar of surf wax on the board with one hand, nothing else on the sand.",
+          "immediate": "A phone photo taken across the aisle of an empty city bus late at night: one man in his thirties, the only passenger, sits by the window with headphones around his neck, his head resting against the glass, harsh fluorescent light inside, blurred orange street lights outside, empty seats around him, no text anywhere.",
           "type": "text"
         }
       },
       "folded": true,
       "sortMtime": 1
     },
-    "09250fc4-42de-4acc-9abb-01829fcd348e": {
+    "e2872d55-0ded-47e6-a6b7-77153bf54e23": {
       "name": "Negative Prompt",
       "label": "config",
       "expression": {
@@ -24,19 +24,19 @@
       "folded": true,
       "sortMtime": 2
     },
-    "ed709d3e-15a8-450e-be79-724a7d8bd17e": {
+    "132f81d4-a1ce-4f43-8ea9-a2160cff8abd": {
       "name": "Seed",
       "label": "config",
       "expression": {
         "value": {
-          "immediate": "515151",
+          "immediate": "123123",
           "type": "seed"
         }
       },
       "folded": true,
       "sortMtime": 3
     },
-    "90a2d246-dc5a-4ccb-b4ef-31f9deddfb08": {
+    "effb8627-de37-432d-aa75-0e0ff70ef218": {
       "name": "Fast",
       "label": "config",
       "description": "Four steps with the distilled LoRA; off runs the full fifty.",
@@ -52,7 +52,7 @@
       "folded": true,
       "sortMtime": 4
     },
-    "cd83aded-96b2-47a9-abcf-534531c70206": {
+    "9db6192e-307b-45cf-8022-22e8786f06de": {
       "name": "Resolution",
       "label": "config",
       "tags": [
@@ -84,7 +84,7 @@
       "folded": true,
       "sortMtime": 5
     },
-    "9f0b9712-66a3-42b3-b2b1-50b31406956b": {
+    "4b73463b-b384-4499-bbb9-d11a6965c5e5": {
       "name": "Use LoRA",
       "label": "config",
       "tags": [
@@ -99,7 +99,7 @@
       "folded": true,
       "sortMtime": 6
     },
-    "f07063ec-306c-4467-a8ce-34745dd5c73f": {
+    "32103722-57c3-47fb-ad48-0592dd4f5403": {
       "name": "LoRA URL",
       "label": "basic",
       "tags": [
@@ -117,7 +117,7 @@
       "folded": true,
       "sortMtime": 7
     },
-    "3e3b9096-9407-4805-9c08-d2f0c3b16156": {
+    "555cf116-6be4-4a18-81f5-4577ce934389": {
       "name": "LoRA Strength",
       "label": "config",
       "expression": {
@@ -129,7 +129,7 @@
       "folded": true,
       "sortMtime": 8
     },
-    "ed5be9dd-f664-42e5-ac7a-ed52e9f1c826": {
+    "762ca31b-08aa-4e2b-aa01-dd5476e1f287": {
       "name": "Replace trigger words",
       "label": "config",
       "description": "Leave empty to use the model's own trigger words.",
@@ -142,7 +142,7 @@
       "folded": true,
       "sortMtime": 9
     },
-    "184fcf86-813d-4d6f-91e9-3c14dd9a5178": {
+    "5db38ed8-2810-4acc-a701-d1edb1f036c9": {
       "name": "Model",
       "label": "hidden",
       "tags": [
@@ -159,7 +159,7 @@
       "folded": true,
       "sortMtime": 10
     },
-    "d0b66760-06c0-479d-bdf5-36069bac9e33": {
+    "ca5e1518-c974-4ac4-9394-f74469592c97": {
       "name": "Fast LoRA",
       "label": "hidden",
       "tags": [
@@ -176,7 +176,7 @@
       "folded": true,
       "sortMtime": 11
     },
-    "4749bc75-69fd-4483-85f9-3c3c460487ce": {
+    "ef5a068a-cc95-423d-9290-a88a98b9e700": {
       "name": "Text Encoder",
       "label": "hidden",
       "tags": [
@@ -193,7 +193,7 @@
       "folded": true,
       "sortMtime": 12
     },
-    "8d6f39e5-b990-43c0-88c4-8e11ff6db529": {
+    "d30e78c9-6f34-4c47-85ca-e70ea64d36dc": {
       "name": "VAE",
       "label": "hidden",
       "tags": [
@@ -210,7 +210,7 @@
       "folded": true,
       "sortMtime": 13
     },
-    "d8baae24-8a52-43e2-a1cb-f48c1cd758db": {
+    "e790756c-8ea4-4a75-8408-32d008a41977": {
       "name": "Image",
       "tags": [
         "view:output"
@@ -218,33 +218,33 @@
       "expression": {
         "method": "#library/engines/moss-image@1",
         "args": {
-          "prompt": "3ab59c9c-6492-4c13-8b2f-5853e7fe232f",
-          "negative-prompt": "09250fc4-42de-4acc-9abb-01829fcd348e",
-          "seed": "ed709d3e-15a8-450e-be79-724a7d8bd17e",
-          "fast": "90a2d246-dc5a-4ccb-b4ef-31f9deddfb08",
+          "prompt": "fda235f7-7f10-49d4-9193-ef47ebd391c5",
+          "negative-prompt": "e2872d55-0ded-47e6-a6b7-77153bf54e23",
+          "seed": "132f81d4-a1ce-4f43-8ea9-a2160cff8abd",
+          "fast": "effb8627-de37-432d-aa75-0e0ff70ef218",
           "width": {
-            "id": "cd83aded-96b2-47a9-abcf-534531c70206",
+            "id": "9db6192e-307b-45cf-8022-22e8786f06de",
             "slot": "width"
           },
           "height": {
-            "id": "cd83aded-96b2-47a9-abcf-534531c70206",
+            "id": "9db6192e-307b-45cf-8022-22e8786f06de",
             "slot": "height"
           },
-          "use-lora": "9f0b9712-66a3-42b3-b2b1-50b31406956b",
-          "lora-url": "f07063ec-306c-4467-a8ce-34745dd5c73f",
-          "lora-strength": "3e3b9096-9407-4805-9c08-d2f0c3b16156",
-          "replace-trigger-words": "ed5be9dd-f664-42e5-ac7a-ed52e9f1c826",
-          "model": "184fcf86-813d-4d6f-91e9-3c14dd9a5178",
-          "fast-lora": "d0b66760-06c0-479d-bdf5-36069bac9e33",
-          "text-encoder": "4749bc75-69fd-4483-85f9-3c3c460487ce",
-          "vae": "8d6f39e5-b990-43c0-88c4-8e11ff6db529"
+          "use-lora": "4b73463b-b384-4499-bbb9-d11a6965c5e5",
+          "lora-url": "32103722-57c3-47fb-ad48-0592dd4f5403",
+          "lora-strength": "555cf116-6be4-4a18-81f5-4577ce934389",
+          "replace-trigger-words": "762ca31b-08aa-4e2b-aa01-dd5476e1f287",
+          "model": "5db38ed8-2810-4acc-a701-d1edb1f036c9",
+          "fast-lora": "ca5e1518-c974-4ac4-9394-f74469592c97",
+          "text-encoder": "ef5a068a-cc95-423d-9290-a88a98b9e700",
+          "vae": "d30e78c9-6f34-4c47-85ca-e70ea64d36dc"
         }
       },
       "folded": true,
       "sortMtime": 14
     }
   },
-  "name": "Surfboard at sunrise",
+  "name": "Night bus",
   "tags": [
     "base:moss-image",
     "is:simple"
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795958855540,
+  "mtime": 1795959209203,
   "external": true,
-  "sortMtime": 1795950282056
+  "sortMtime": 1795959179727
 }

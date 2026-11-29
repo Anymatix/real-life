@@ -5,7 +5,7 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "An amateur photo of a nurse in blue scrubs on a break, sitting on a bench outside a hospital at sunrise with a sandwich and a coffee, tired but smiling, warm early light.",
+          "immediate": "An amateur photo of a nurse in blue scrubs on a break, sitting alone on a bench outside a hospital at sunrise, holding a paper coffee cup with both hands, tired but smiling, warm low sun on her face, candid.",
           "type": "text"
         }
       },
@@ -29,7 +29,7 @@
       "label": "config",
       "expression": {
         "value": {
-          "immediate": "7155387791",
+          "immediate": "31337",
           "type": "seed"
         }
       },
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795958778601,
+  "mtime": 1795959171202,
   "external": true,
   "sortMtime": 1795851470848
 }
