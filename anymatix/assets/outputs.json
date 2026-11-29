@@ -6,13 +6,6 @@
       "type": "image"
     }
   ],
-  "anymatix/beach-volleyball.json": [
-    {
-      "item": "9412da54-536d-403e-b9c6-20e667993528",
-      "hash": "2ee68015f0c3c7b99873bf988f10758737a5d90e29a774132fbc9ed7344e732c",
-      "type": "image"
-    }
-  ],
   "anymatix/bus-stop.json": [
     {
       "item": "b525afaf-d788-4be4-b1e9-53cdb381d1c9",
@@ -55,13 +48,6 @@
       "type": "image"
     }
   ],
-  "anymatix/moving-day.json": [
-    {
-      "item": "aabba5ca-80e5-4104-8a84-36d2696340ca",
-      "hash": "da56ec4b652eb00f67878b891d07d08cd476e90270f170359bdc2676e1cebc1b",
-      "type": "image"
-    }
-  ],
   "anymatix/night-bus.json": [
     {
       "item": "e790756c-8ea4-4a75-8408-32d008a41977",
@@ -80,20 +66,6 @@
     {
       "item": "2fee40e5-f4ec-4e99-a9c9-c8d1fd803fd9",
       "hash": "b45c63aa9440a0c18e81f7d0b0d5b1572eff2991836d0c6ac01dd26146b1377f",
-      "type": "image"
-    }
-  ],
-  "anymatix/rooftop-dinner.json": [
-    {
-      "item": "a7b7fb50-7a0b-44de-8307-c89a4aa1b6f8",
-      "hash": "d9124e472450ec7e9a3b574ecb30167f8a3e4656febe37deaa6458d341e697d7",
-      "type": "image"
-    }
-  ],
-  "anymatix/surfboard-at-sunrise.json": [
-    {
-      "item": "d8baae24-8a52-43e2-a1cb-f48c1cd758db",
-      "hash": "e858420f303cdc488af6c6fd898657d70f5c0a93eb7d3142f28a5a8df578417e",
       "type": "image"
     }
   ],
