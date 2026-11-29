@@ -1,18 +1,18 @@
 {
   "elements": {
-    "bc9cdb25-2bd8-45af-9ea3-290a85b1f8ac": {
+    "8844d92a-d08a-49c2-b32c-981868d22cc5": {
       "name": "Prompt",
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "A phone photo through the window of a small café on a rainy morning, a woman writing in a notebook at the counter, the window reflecting the street, a menu board that reads \"SOUP OF THE DAY: LENTIL\".",
+          "immediate": "A phone snapshot of friends at the beach: a woman in a bikini laughing as she shakes water from her hair, a man in swim shorts holding a volleyball, bright midday sun, no text.",
           "type": "text"
         }
       },
       "folded": true,
       "sortMtime": 1
     },
-    "1d98ef68-b6b6-43c7-a87e-c711fb09fe41": {
+    "5b263fb1-ad27-4a18-b6b3-ae11f685d6b5": {
       "name": "Negative Prompt",
       "label": "config",
       "expression": {
@@ -24,7 +24,7 @@
       "folded": true,
       "sortMtime": 2
     },
-    "a85d7569-9c04-47d9-a710-351ea3992ccd": {
+    "9ac6751d-ca7b-48d8-9e9a-d0da68c41d30": {
       "name": "Seed",
       "label": "config",
       "expression": {
@@ -36,7 +36,7 @@
       "folded": true,
       "sortMtime": 3
     },
-    "6f918987-96fe-49a8-bc85-5d2d8f145f69": {
+    "4dd1aaa1-0410-4a09-a40f-5bc203f87f60": {
       "name": "Fast",
       "label": "config",
       "description": "Four steps with the distilled LoRA; off runs the full fifty.",
@@ -52,7 +52,7 @@
       "folded": true,
       "sortMtime": 4
     },
-    "2e22465a-3292-4254-8957-c99d33cb4627": {
+    "4fb366c4-fcc7-4c81-bf1b-a06d056faeca": {
       "name": "Resolution",
       "label": "config",
       "tags": [
@@ -84,7 +84,7 @@
       "folded": true,
       "sortMtime": 5
     },
-    "e2a7b57b-46bb-440a-acf8-e661b0578cf7": {
+    "20a8c4b4-1efd-4bc6-8cbd-54bc6692da46": {
       "name": "Use LoRA",
       "label": "config",
       "tags": [
@@ -99,7 +99,7 @@
       "folded": true,
       "sortMtime": 6
     },
-    "3e1f9b69-7102-47ef-880d-d0da593a98d9": {
+    "c171bb10-4116-416c-929d-da3175f7c2ea": {
       "name": "LoRA URL",
       "label": "basic",
       "tags": [
@@ -117,7 +117,7 @@
       "folded": true,
       "sortMtime": 7
     },
-    "b01255e9-7ee8-45ed-8860-da8093d71ddc": {
+    "fecba775-bd89-4f53-acfa-8234019b4dd5": {
       "name": "LoRA Strength",
       "label": "config",
       "expression": {
@@ -129,7 +129,7 @@
       "folded": true,
       "sortMtime": 8
     },
-    "ba44ea49-d6a3-4706-9dac-8b34a5b03d02": {
+    "13cd7801-0fe5-4b88-b06c-4f8465e5744e": {
       "name": "Replace trigger words",
       "label": "config",
       "description": "Leave empty to use the model's own trigger words.",
@@ -142,7 +142,7 @@
       "folded": true,
       "sortMtime": 9
     },
-    "2b592236-f559-4870-8e44-db384b1b49d9": {
+    "0e134d0d-a292-49f6-8fa4-0952d71ec37f": {
       "name": "Model",
       "label": "hidden",
       "tags": [
@@ -159,7 +159,7 @@
       "folded": true,
       "sortMtime": 10
     },
-    "3ef239c4-6909-4356-bd7e-c238219d2c3b": {
+    "badb0e3c-2048-4f60-98e4-a772dd27e6f8": {
       "name": "Fast LoRA",
       "label": "hidden",
       "tags": [
@@ -176,7 +176,7 @@
       "folded": true,
       "sortMtime": 11
     },
-    "c24efbcb-2465-439e-a722-3dd942e0010e": {
+    "c509a192-9a71-4093-a0f9-8089e91c3287": {
       "name": "Text Encoder",
       "label": "hidden",
       "tags": [
@@ -193,7 +193,7 @@
       "folded": true,
       "sortMtime": 12
     },
-    "b6f04226-2e3d-40b2-836e-4a17f360959f": {
+    "09dae8f4-87bd-4ec9-a815-bb3be805d783": {
       "name": "VAE",
       "label": "hidden",
       "tags": [
@@ -210,7 +210,7 @@
       "folded": true,
       "sortMtime": 13
     },
-    "df57b04a-ff8a-4ab7-aa0b-a7de1780f8ea": {
+    "9412da54-536d-403e-b9c6-20e667993528": {
       "name": "Image",
       "tags": [
         "view:output"
@@ -218,33 +218,33 @@
       "expression": {
         "method": "#library/engines/moss-image@1",
         "args": {
-          "prompt": "bc9cdb25-2bd8-45af-9ea3-290a85b1f8ac",
-          "negative-prompt": "1d98ef68-b6b6-43c7-a87e-c711fb09fe41",
-          "seed": "a85d7569-9c04-47d9-a710-351ea3992ccd",
-          "fast": "6f918987-96fe-49a8-bc85-5d2d8f145f69",
+          "prompt": "8844d92a-d08a-49c2-b32c-981868d22cc5",
+          "negative-prompt": "5b263fb1-ad27-4a18-b6b3-ae11f685d6b5",
+          "seed": "9ac6751d-ca7b-48d8-9e9a-d0da68c41d30",
+          "fast": "4dd1aaa1-0410-4a09-a40f-5bc203f87f60",
           "width": {
-            "id": "2e22465a-3292-4254-8957-c99d33cb4627",
+            "id": "4fb366c4-fcc7-4c81-bf1b-a06d056faeca",
             "slot": "width"
           },
           "height": {
-            "id": "2e22465a-3292-4254-8957-c99d33cb4627",
+            "id": "4fb366c4-fcc7-4c81-bf1b-a06d056faeca",
             "slot": "height"
           },
-          "use-lora": "e2a7b57b-46bb-440a-acf8-e661b0578cf7",
-          "lora-url": "3e1f9b69-7102-47ef-880d-d0da593a98d9",
-          "lora-strength": "b01255e9-7ee8-45ed-8860-da8093d71ddc",
-          "replace-trigger-words": "ba44ea49-d6a3-4706-9dac-8b34a5b03d02",
-          "model": "2b592236-f559-4870-8e44-db384b1b49d9",
-          "fast-lora": "3ef239c4-6909-4356-bd7e-c238219d2c3b",
-          "text-encoder": "c24efbcb-2465-439e-a722-3dd942e0010e",
-          "vae": "b6f04226-2e3d-40b2-836e-4a17f360959f"
+          "use-lora": "20a8c4b4-1efd-4bc6-8cbd-54bc6692da46",
+          "lora-url": "c171bb10-4116-416c-929d-da3175f7c2ea",
+          "lora-strength": "fecba775-bd89-4f53-acfa-8234019b4dd5",
+          "replace-trigger-words": "13cd7801-0fe5-4b88-b06c-4f8465e5744e",
+          "model": "0e134d0d-a292-49f6-8fa4-0952d71ec37f",
+          "fast-lora": "badb0e3c-2048-4f60-98e4-a772dd27e6f8",
+          "text-encoder": "c509a192-9a71-4093-a0f9-8089e91c3287",
+          "vae": "09dae8f4-87bd-4ec9-a815-bb3be805d783"
         }
       },
       "folded": true,
       "sortMtime": 14
     }
   },
-  "name": "Corner café",
+  "name": "Beach volleyball",
   "tags": [
     "base:moss-image",
     "is:simple"
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795958791153,
+  "mtime": 1795958798339,
   "external": true,
-  "sortMtime": 1795851498998
+  "sortMtime": 1795950266954
 }

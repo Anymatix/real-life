@@ -1,18 +1,18 @@
 {
   "elements": {
-    "c320a1db-7915-49ac-b843-7467eee8eb68": {
+    "b5b0a135-419a-4f61-bac7-df7476cdfef8": {
       "name": "Prompt",
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "A phone photo of a woman sitting on a plastic chair in a laundromat at night, facing the camera, reading a magazine on her lap, the row of dryers spinning behind her, buzzing fluorescent light, a single shopping bag at her feet, no text anywhere.",
+          "immediate": "A candid phone photo of a woman in her forties in a trench coat getting into a taxi on a rainy city street at night, one hand holding the door, wet hair, reflections of shop lights on the pavement, slightly tilted, no text anywhere.",
           "type": "text"
         }
       },
       "folded": true,
       "sortMtime": 1
     },
-    "78843be9-00b7-42fc-b7d7-8461f460362c": {
+    "97a697fa-655e-41b2-bc04-dd9c5fd5e808": {
       "name": "Negative Prompt",
       "label": "config",
       "expression": {
@@ -24,19 +24,19 @@
       "folded": true,
       "sortMtime": 2
     },
-    "fca3a051-8c4d-4df7-bb6b-16059c002017": {
+    "fecf2a11-b7e9-4c1d-83fa-a38483db56d8": {
       "name": "Seed",
       "label": "config",
       "expression": {
         "value": {
-          "immediate": "60606",
+          "immediate": "6262",
           "type": "seed"
         }
       },
       "folded": true,
       "sortMtime": 3
     },
-    "ba95145b-809c-496d-97b3-018eed316b24": {
+    "360c0dd2-ee34-4a9a-937b-bc01d6bbd429": {
       "name": "Fast",
       "label": "config",
       "description": "Four steps with the distilled LoRA; off runs the full fifty.",
@@ -52,7 +52,7 @@
       "folded": true,
       "sortMtime": 4
     },
-    "ae032e2c-1fb6-4d7d-8306-557d353bfd3c": {
+    "ce2a52e9-2a1e-49d9-acbc-3aea3e1c28d8": {
       "name": "Resolution",
       "label": "config",
       "tags": [
@@ -84,7 +84,7 @@
       "folded": true,
       "sortMtime": 5
     },
-    "8e88ee2f-4c13-43ba-88c8-083f64a02768": {
+    "6be55763-815b-4381-89f0-2419451d804b": {
       "name": "Use LoRA",
       "label": "config",
       "tags": [
@@ -99,7 +99,7 @@
       "folded": true,
       "sortMtime": 6
     },
-    "8423ad0c-ac7d-4113-9ee3-2a05c913eca0": {
+    "4eb4e2b8-c57f-4f1e-8935-52271773952f": {
       "name": "LoRA URL",
       "label": "basic",
       "tags": [
@@ -117,7 +117,7 @@
       "folded": true,
       "sortMtime": 7
     },
-    "92a945e1-7f47-46c1-a034-ce6b39a3810b": {
+    "4f225f54-7e98-46c2-962b-bf3f472b27ee": {
       "name": "LoRA Strength",
       "label": "config",
       "expression": {
@@ -129,7 +129,7 @@
       "folded": true,
       "sortMtime": 8
     },
-    "29d216b9-2c95-481e-99f4-121b37fd637d": {
+    "506a9d91-3aee-4246-a193-4905b6290f65": {
       "name": "Replace trigger words",
       "label": "config",
       "description": "Leave empty to use the model's own trigger words.",
@@ -142,7 +142,7 @@
       "folded": true,
       "sortMtime": 9
     },
-    "ff70c720-15f5-448e-89ff-82cb12e72d68": {
+    "8300cab2-8464-43d2-b632-fe37be258204": {
       "name": "Model",
       "label": "hidden",
       "tags": [
@@ -159,7 +159,7 @@
       "folded": true,
       "sortMtime": 10
     },
-    "53ab554c-ea2d-4cf5-a4ba-366bc12ad6cf": {
+    "a226bc02-6ceb-49ee-ba50-1b4122a2e2fe": {
       "name": "Fast LoRA",
       "label": "hidden",
       "tags": [
@@ -176,7 +176,7 @@
       "folded": true,
       "sortMtime": 11
     },
-    "bc4cec56-2d05-41f6-b6b0-5633d817a8ad": {
+    "22c7ae19-c54f-4e1d-8a31-cfa9b6a02400": {
       "name": "Text Encoder",
       "label": "hidden",
       "tags": [
@@ -193,7 +193,7 @@
       "folded": true,
       "sortMtime": 12
     },
-    "06429aa5-8517-41c2-9cb6-b5985a41ad32": {
+    "a72cfd82-4a16-440c-b11f-01520f237245": {
       "name": "VAE",
       "label": "hidden",
       "tags": [
@@ -210,7 +210,7 @@
       "folded": true,
       "sortMtime": 13
     },
-    "78243087-8e1d-44ea-97fc-35422c52119d": {
+    "5450a6fe-824e-49e0-8fb6-9443e1860949": {
       "name": "Image",
       "tags": [
         "view:output"
@@ -218,33 +218,33 @@
       "expression": {
         "method": "#library/engines/moss-image@1",
         "args": {
-          "prompt": "c320a1db-7915-49ac-b843-7467eee8eb68",
-          "negative-prompt": "78843be9-00b7-42fc-b7d7-8461f460362c",
-          "seed": "fca3a051-8c4d-4df7-bb6b-16059c002017",
-          "fast": "ba95145b-809c-496d-97b3-018eed316b24",
+          "prompt": "b5b0a135-419a-4f61-bac7-df7476cdfef8",
+          "negative-prompt": "97a697fa-655e-41b2-bc04-dd9c5fd5e808",
+          "seed": "fecf2a11-b7e9-4c1d-83fa-a38483db56d8",
+          "fast": "360c0dd2-ee34-4a9a-937b-bc01d6bbd429",
           "width": {
-            "id": "ae032e2c-1fb6-4d7d-8306-557d353bfd3c",
+            "id": "ce2a52e9-2a1e-49d9-acbc-3aea3e1c28d8",
             "slot": "width"
           },
           "height": {
-            "id": "ae032e2c-1fb6-4d7d-8306-557d353bfd3c",
+            "id": "ce2a52e9-2a1e-49d9-acbc-3aea3e1c28d8",
             "slot": "height"
           },
-          "use-lora": "8e88ee2f-4c13-43ba-88c8-083f64a02768",
-          "lora-url": "8423ad0c-ac7d-4113-9ee3-2a05c913eca0",
-          "lora-strength": "92a945e1-7f47-46c1-a034-ce6b39a3810b",
-          "replace-trigger-words": "29d216b9-2c95-481e-99f4-121b37fd637d",
-          "model": "ff70c720-15f5-448e-89ff-82cb12e72d68",
-          "fast-lora": "53ab554c-ea2d-4cf5-a4ba-366bc12ad6cf",
-          "text-encoder": "bc4cec56-2d05-41f6-b6b0-5633d817a8ad",
-          "vae": "06429aa5-8517-41c2-9cb6-b5985a41ad32"
+          "use-lora": "6be55763-815b-4381-89f0-2419451d804b",
+          "lora-url": "4eb4e2b8-c57f-4f1e-8935-52271773952f",
+          "lora-strength": "4f225f54-7e98-46c2-962b-bf3f472b27ee",
+          "replace-trigger-words": "506a9d91-3aee-4246-a193-4905b6290f65",
+          "model": "8300cab2-8464-43d2-b632-fe37be258204",
+          "fast-lora": "a226bc02-6ceb-49ee-ba50-1b4122a2e2fe",
+          "text-encoder": "22c7ae19-c54f-4e1d-8a31-cfa9b6a02400",
+          "vae": "a72cfd82-4a16-440c-b11f-01520f237245"
         }
       },
       "folded": true,
       "sortMtime": 14
     }
   },
-  "name": "Laundromat",
+  "name": "Taxi in the rain",
   "tags": [
     "base:moss-image",
     "is:simple"
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795959177951,
+  "mtime": 1795979602111,
   "external": true,
-  "sortMtime": 1795851460608
+  "sortMtime": 1795979578553
 }

@@ -1,4 +1,11 @@
 {
+  "anymatix/bakery-at-dawn.json": [
+    {
+      "item": "36e3b761-118e-4210-88af-58ff724de766",
+      "hash": "7eae493c0add749947c09dcb3e94d59e3457ed9b72db65a7c6cd39cd26f5a1d7",
+      "type": "image"
+    }
+  ],
   "anymatix/beach-towel.json": [
     {
       "item": "ea3a58dc-9309-4462-8be1-0a832347b1cf",
@@ -6,17 +13,17 @@
       "type": "image"
     }
   ],
+  "anymatix/beach-volleyball.json": [
+    {
+      "item": "9412da54-536d-403e-b9c6-20e667993528",
+      "hash": "2ee68015f0c3c7b99873bf988f10758737a5d90e29a774132fbc9ed7344e732c",
+      "type": "image"
+    }
+  ],
   "anymatix/bus-stop.json": [
     {
       "item": "b525afaf-d788-4be4-b1e9-53cdb381d1c9",
       "hash": "1e7195a985bc3b3ad34925afa956ce7ab0b60e6ab2e8e63155e631937ff3fb94",
-      "type": "image"
-    }
-  ],
-  "anymatix/corner-caf.json": [
-    {
-      "item": "df57b04a-ff8a-4ab7-aa0b-a7de1780f8ea",
-      "hash": "edc5dd63c7879a26bfc81a91d92f58f45335bf3ce80ab2c2224f30525c44da5e",
       "type": "image"
     }
   ],
@@ -31,13 +38,6 @@
     {
       "item": "2ab7d181-4b75-48a4-ae94-80705919ae52",
       "hash": "c31455221a5122860132bcdb56596978591244f29c8866669c3026c94fc66f38",
-      "type": "image"
-    }
-  ],
-  "anymatix/laundromat.json": [
-    {
-      "item": "78243087-8e1d-44ea-97fc-35422c52119d",
-      "hash": "01b5d2059e6bcd98bf205de9bf4d4a4d41cebff9833d8c582f567b9cf218a27e",
       "type": "image"
     }
   ],
@@ -66,6 +66,13 @@
     {
       "item": "2fee40e5-f4ec-4e99-a9c9-c8d1fd803fd9",
       "hash": "b45c63aa9440a0c18e81f7d0b0d5b1572eff2991836d0c6ac01dd26146b1377f",
+      "type": "image"
+    }
+  ],
+  "anymatix/taxi-in-the-rain.json": [
+    {
+      "item": "5450a6fe-824e-49e0-8fb6-9443e1860949",
+      "hash": "92e05dbf814912e67c37345e139c3f7eac320b5cb9a78d27a5621d745a6987ca",
       "type": "image"
     }
   ],
