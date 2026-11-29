@@ -13,20 +13,6 @@
       "type": "image"
     }
   ],
-  "anymatix/bike-repair.json": [
-    {
-      "item": "6257c569-9b1b-4036-859b-feec0049d979",
-      "hash": "8886bcb0879843f7505f66431a331ede8f0ab421d5a2d32029e3610e023cc441",
-      "type": "image"
-    }
-  ],
-  "anymatix/birthday-candles.json": [
-    {
-      "item": "0f5be2ad-1085-417a-b2e9-ecda6668021d",
-      "hash": "82391e31d670b9921e5235ab1e0b8c1a1c52992e7302cdb1f89f9ebe2e58365f",
-      "type": "image"
-    }
-  ],
   "anymatix/bus-stop.json": [
     {
       "item": "b525afaf-d788-4be4-b1e9-53cdb381d1c9",
@@ -38,13 +24,6 @@
     {
       "item": "df57b04a-ff8a-4ab7-aa0b-a7de1780f8ea",
       "hash": "6ff58d20ac3438485376e561b7d7b5740330071dc17aff7f812bdb58f4ef13d3",
-      "type": "image"
-    }
-  ],
-  "anymatix/corner-shop.json": [
-    {
-      "item": "fc5bf43c-063a-4cb9-b3f1-488e2e21a7c8",
-      "hash": "717732d390e94fe4703225465cc94d82b9f316fe00478ea08eb47e2fa88d2a5b",
       "type": "image"
     }
   ],
@@ -94,13 +73,6 @@
     {
       "item": "a7b7fb50-7a0b-44de-8307-c89a4aa1b6f8",
       "hash": "db852a5a2c7027fbb22b06efdbcfc806499bc6a8d63dfec652da2a14e11e7fda",
-      "type": "image"
-    }
-  ],
-  "anymatix/snow-day.json": [
-    {
-      "item": "5dcf6f34-ba2f-4349-8828-f13d2b9df116",
-      "hash": "c364cac6356d093a6255959c600ad5995da8ec7dd163ebd79f601050d0871d6b",
       "type": "image"
     }
   ],
