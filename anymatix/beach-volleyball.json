@@ -1,17 +1,18 @@
 {
   "elements": {
-    "d9e5ea69-0696-4bf8-b191-09568e032ba5": {
+    "8844d92a-d08a-49c2-b32c-981868d22cc5": {
       "name": "Prompt",
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "A snapshot of kids building a lopsided snowman in a suburban front yard, a young father helping with the carrot nose, grey overcast light, the family car half covered in snow behind them.",
+          "immediate": "A phone snapshot of friends at the beach: a young woman in a bikini laughing as she shakes water from her hair, a young man in swim shorts holding a volleyball, bright midday sun, no text.",
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
-    "4ae869b0-4f95-4d5c-8446-e2002972f144": {
+    "5b263fb1-ad27-4a18-b6b3-ae11f685d6b5": {
       "name": "Negative Prompt",
       "label": "config",
       "expression": {
@@ -20,9 +21,10 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
-    "a09ce3e6-d977-4989-922b-f042fd35f9ec": {
+    "9ac6751d-ca7b-48d8-9e9a-d0da68c41d30": {
       "name": "Seed",
       "label": "config",
       "expression": {
@@ -31,9 +33,10 @@
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
-    "b25b37c2-5ab7-4aef-be92-3eedd4069fee": {
+    "4dd1aaa1-0410-4a09-a40f-5bc203f87f60": {
       "name": "Fast",
       "label": "config",
       "description": "Four steps with the distilled LoRA; off runs the full fifty.",
@@ -46,9 +49,10 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
-    "a5dc18a9-e076-4339-a75e-3744e1a21e0f": {
+    "4fb366c4-fcc7-4c81-bf1b-a06d056faeca": {
       "name": "Resolution",
       "label": "config",
       "tags": [
@@ -77,9 +81,10 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
-    "c88e49f2-a5c0-4991-8f8c-fb9dc0d1668e": {
+    "20a8c4b4-1efd-4bc6-8cbd-54bc6692da46": {
       "name": "Use LoRA",
       "label": "config",
       "tags": [
@@ -91,9 +96,10 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
-    "2d8fc905-a29d-4a86-aa8e-86a3c5f29d32": {
+    "c171bb10-4116-416c-929d-da3175f7c2ea": {
       "name": "LoRA URL",
       "label": "basic",
       "tags": [
@@ -108,9 +114,10 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
-    "4e569fe7-4b07-45e4-96ba-9a7465538bca": {
+    "fecba775-bd89-4f53-acfa-8234019b4dd5": {
       "name": "LoRA Strength",
       "label": "config",
       "expression": {
@@ -119,9 +126,10 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
-    "34140743-5b4f-427c-9296-2956c94bd2b8": {
+    "13cd7801-0fe5-4b88-b06c-4f8465e5744e": {
       "name": "Replace trigger words",
       "label": "config",
       "description": "Leave empty to use the model's own trigger words.",
@@ -131,9 +139,10 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
-    "487b2ef1-a724-4024-bd78-5b46447dadf0": {
+    "0e134d0d-a292-49f6-8fa4-0952d71ec37f": {
       "name": "Model",
       "label": "hidden",
       "tags": [
@@ -147,9 +156,10 @@
           "type": "url/diffusion_model"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
-    "a11ad725-3b08-4496-8823-5718f3d37065": {
+    "badb0e3c-2048-4f60-98e4-a772dd27e6f8": {
       "name": "Fast LoRA",
       "label": "hidden",
       "tags": [
@@ -163,9 +173,10 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
-    "a9157683-01df-4154-bf41-9a39013ed95e": {
+    "c509a192-9a71-4093-a0f9-8089e91c3287": {
       "name": "Text Encoder",
       "label": "hidden",
       "tags": [
@@ -179,9 +190,10 @@
           "type": "url/text_encoders"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
-    "5001fcd7-5d58-46da-859d-5f7140365d0e": {
+    "09dae8f4-87bd-4ec9-a815-bb3be805d783": {
       "name": "VAE",
       "label": "hidden",
       "tags": [
@@ -195,9 +207,10 @@
           "type": "url/vae"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
-    "5dcf6f34-ba2f-4349-8828-f13d2b9df116": {
+    "9412da54-536d-403e-b9c6-20e667993528": {
       "name": "Image",
       "tags": [
         "view:output"
@@ -205,32 +218,33 @@
       "expression": {
         "method": "#library/engines/moss-image@1",
         "args": {
-          "prompt": "d9e5ea69-0696-4bf8-b191-09568e032ba5",
-          "negative-prompt": "4ae869b0-4f95-4d5c-8446-e2002972f144",
-          "seed": "a09ce3e6-d977-4989-922b-f042fd35f9ec",
-          "fast": "b25b37c2-5ab7-4aef-be92-3eedd4069fee",
+          "prompt": "8844d92a-d08a-49c2-b32c-981868d22cc5",
+          "negative-prompt": "5b263fb1-ad27-4a18-b6b3-ae11f685d6b5",
+          "seed": "9ac6751d-ca7b-48d8-9e9a-d0da68c41d30",
+          "fast": "4dd1aaa1-0410-4a09-a40f-5bc203f87f60",
           "width": {
-            "id": "a5dc18a9-e076-4339-a75e-3744e1a21e0f",
+            "id": "4fb366c4-fcc7-4c81-bf1b-a06d056faeca",
             "slot": "width"
           },
           "height": {
-            "id": "a5dc18a9-e076-4339-a75e-3744e1a21e0f",
+            "id": "4fb366c4-fcc7-4c81-bf1b-a06d056faeca",
             "slot": "height"
           },
-          "use-lora": "c88e49f2-a5c0-4991-8f8c-fb9dc0d1668e",
-          "lora-url": "2d8fc905-a29d-4a86-aa8e-86a3c5f29d32",
-          "lora-strength": "4e569fe7-4b07-45e4-96ba-9a7465538bca",
-          "replace-trigger-words": "34140743-5b4f-427c-9296-2956c94bd2b8",
-          "model": "487b2ef1-a724-4024-bd78-5b46447dadf0",
-          "fast-lora": "a11ad725-3b08-4496-8823-5718f3d37065",
-          "text-encoder": "a9157683-01df-4154-bf41-9a39013ed95e",
-          "vae": "5001fcd7-5d58-46da-859d-5f7140365d0e"
+          "use-lora": "20a8c4b4-1efd-4bc6-8cbd-54bc6692da46",
+          "lora-url": "c171bb10-4116-416c-929d-da3175f7c2ea",
+          "lora-strength": "fecba775-bd89-4f53-acfa-8234019b4dd5",
+          "replace-trigger-words": "13cd7801-0fe5-4b88-b06c-4f8465e5744e",
+          "model": "0e134d0d-a292-49f6-8fa4-0952d71ec37f",
+          "fast-lora": "badb0e3c-2048-4f60-98e4-a772dd27e6f8",
+          "text-encoder": "c509a192-9a71-4093-a0f9-8089e91c3287",
+          "vae": "09dae8f4-87bd-4ec9-a815-bb3be805d783"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     }
   },
-  "name": "Snow day",
+  "name": "Beach volleyball",
   "tags": [
     "base:moss-image",
     "is:simple"
@@ -240,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795851504809,
+  "mtime": 1795950281124,
   "external": true,
-  "sortMtime": 1795851478371
+  "sortMtime": 1795950266954
 }

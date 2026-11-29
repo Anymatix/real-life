@@ -5,11 +5,12 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "An amateur phone photo of a young nurse in blue scrubs on a break, sitting on a bench outside a hospital entrance at sunrise with a sandwich and a coffee, tired but smiling at the camera, warm early light.",
+          "immediate": "An amateur photo of a young nurse in blue scrubs on a break, sitting on a bench outside a hospital at sunrise with a sandwich and a coffee, tired but smiling, warm early light.",
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
     "822d77a0-2970-4fdb-98bb-43a88f58f0cf": {
       "name": "Negative Prompt",
@@ -20,18 +21,20 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
     "babac76e-f0ab-4dd5-a777-a867c5ad3486": {
       "name": "Seed",
       "label": "config",
       "expression": {
         "value": {
-          "immediate": "1014303475",
+          "immediate": "7155387791",
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
     "94abf67b-547e-4647-a097-23117505df9b": {
       "name": "Fast",
@@ -46,7 +49,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
     "875e7920-9d4b-4495-96b4-716668ec0317": {
       "name": "Resolution",
@@ -77,7 +81,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
     "c50730d9-9e15-4d4a-aae7-f6ad25c65bed": {
       "name": "Use LoRA",
@@ -91,7 +96,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
     "0996b8a7-92e5-4e28-aefc-ebd6610892d4": {
       "name": "LoRA URL",
@@ -108,7 +114,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
     "94fa3aea-62de-436c-90c3-606b38211c6e": {
       "name": "LoRA Strength",
@@ -119,7 +126,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
     "77e97d84-53d1-48ad-b3e1-97f890441672": {
       "name": "Replace trigger words",
@@ -131,7 +139,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
     "85da1f3d-2cc4-4281-ab8a-f2732da88329": {
       "name": "Model",
@@ -147,7 +156,8 @@
           "type": "url/diffusion_model"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
     "7841bad8-c968-469f-b7d0-522cdcc931e1": {
       "name": "Fast LoRA",
@@ -163,7 +173,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
     "c79a8cd9-82b2-495b-b2e3-0c5c09cdef3d": {
       "name": "Text Encoder",
@@ -179,7 +190,8 @@
           "type": "url/text_encoders"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
     "545f2c5a-2b05-4019-b6c1-9b8adba08802": {
       "name": "VAE",
@@ -195,7 +207,8 @@
           "type": "url/vae"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
     "2ab7d181-4b75-48a4-ae94-80705919ae52": {
       "name": "Image",
@@ -227,7 +240,8 @@
           "vae": "545f2c5a-2b05-4019-b6c1-9b8adba08802"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     }
   },
   "name": "Late shift",
@@ -240,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795851626282,
+  "mtime": 1795950348017,
   "external": true,
   "sortMtime": 1795851470848
 }

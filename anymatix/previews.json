@@ -1,16 +1,15 @@
 {
   "anymatix/beach-towel.json": "previews/beach-towel.png",
-  "anymatix/bike-repair.json": "previews/bike-repair.png",
-  "anymatix/birthday-candles.json": "previews/birthday-candles.png",
+  "anymatix/beach-volleyball.json": "previews/beach-volleyball.png",
   "anymatix/bus-stop.json": "previews/bus-stop.png",
   "anymatix/corner-caf.json": "previews/corner-caf.png",
-  "anymatix/corner-shop.json": "previews/corner-shop.png",
   "anymatix/dog-in-the-car.json": "previews/dog-in-the-car.png",
   "anymatix/late-shift.json": "previews/late-shift.png",
   "anymatix/laundromat.json": "previews/laundromat.png",
   "anymatix/market-stall.json": "previews/market-stall.png",
   "anymatix/moving-day.json": "previews/moving-day.png",
+  "anymatix/promenade-bike.json": "previews/promenade-bike.png",
   "anymatix/rooftop-dinner.json": "previews/rooftop-dinner.png",
-  "anymatix/snow-day.json": "previews/snow-day.png",
+  "anymatix/surfboard-at-sunrise.json": "previews/surfboard-at-sunrise.png",
   "anymatix/train-window.json": "previews/train-window.png"
 }
