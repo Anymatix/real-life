@@ -5,7 +5,7 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "A candid phone photo of a woman in a sundress with bare shoulders cycling along a seaside promenade, wind in her hair. She is riding the bicycle, both hands on the handlebars, no signs or text anywhere.",
+          "immediate": "A candid phone photo of a young woman in a sundress with bare shoulders cycling along a seaside promenade, wind in her hair, no text.",
           "type": "text"
         }
       },
@@ -29,7 +29,7 @@
       "label": "config",
       "expression": {
         "value": {
-          "immediate": "777001",
+          "immediate": "1014303475",
           "type": "seed"
         }
       },
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795958849193,
+  "mtime": 1795950285159,
   "external": true,
   "sortMtime": 1795950278055
 }

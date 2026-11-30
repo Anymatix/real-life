@@ -5,7 +5,7 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "An everyday photo at a morning market, a man selling tomatoes and peppers from wooden crates, a small chalkboard price sign that reads only \"3 EURO\" in big chalk letters, morning shade under a striped awning. Plain wooden crates with no writing on them.",
+          "immediate": "An everyday photo at a Saturday market, a young man selling tomatoes and peppers from wooden crates, a chalkboard price sign that reads \"2 KG 3 EURO\", morning shade under a striped awning.",
           "type": "text"
         }
       },
@@ -29,7 +29,7 @@
       "label": "config",
       "expression": {
         "value": {
-          "immediate": "90210",
+          "immediate": "1014303475",
           "type": "seed"
         }
       },
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795958873716,
+  "mtime": 1795851473968,
   "external": true,
   "sortMtime": 1795851467525
 }

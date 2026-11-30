@@ -5,7 +5,7 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "A casual phone photo taken from a train seat, a woman asleep against the window with her scarf as a pillow, green countryside rushing past, soft afternoon light, slightly grainy.",
+          "immediate": "A casual phone photo taken from a train seat, a young woman asleep against the window with her scarf as a pillow, green countryside rushing past, soft afternoon light, slightly grainy.",
           "type": "text"
         }
       },
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795958753080,
+  "mtime": 1795851452425,
   "external": true,
   "sortMtime": 1795851445275
 }

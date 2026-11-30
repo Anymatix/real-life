@@ -6,13 +6,6 @@
       "type": "image"
     }
   ],
-  "anymatix/beach-towel.json": [
-    {
-      "item": "ea3a58dc-9309-4462-8be1-0a832347b1cf",
-      "hash": "f8dc3faf5af6ef98188d8df12c1856d383b4117dcd3b5fbd9001eb97ed5dce86",
-      "type": "image"
-    }
-  ],
   "anymatix/beach-volleyball.json": [
     {
       "item": "9412da54-536d-403e-b9c6-20e667993528",
@@ -23,14 +16,7 @@
   "anymatix/bus-stop.json": [
     {
       "item": "b525afaf-d788-4be4-b1e9-53cdb381d1c9",
-      "hash": "1e7195a985bc3b3ad34925afa956ce7ab0b60e6ab2e8e63155e631937ff3fb94",
-      "type": "image"
-    }
-  ],
-  "anymatix/dog-in-the-car.json": [
-    {
-      "item": "cfe9ef3b-deb9-466f-ae13-bb56815721e0",
-      "hash": "0a8f7370d3fe1bf06802cd47ed61e26ef6c0fc46615bc258b807da18971c53e5",
+      "hash": "8b22d23b6123313380672515a1efe28d300fc2aa10925321d5baee64108d5894",
       "type": "image"
     }
   ],
@@ -44,7 +30,7 @@
   "anymatix/market-stall.json": [
     {
       "item": "ee8f6ff5-a34e-42d2-8eb8-f5fd024c11d5",
-      "hash": "b7516c49e6210e9b1ba557a134958ac9eac7b77176c77d678fc6b1c0d094a249",
+      "hash": "0303391618457a5d91c68eacae7c57de26f3ca6b14977bc9190308be70296782",
       "type": "image"
     }
   ],
@@ -65,14 +51,14 @@
   "anymatix/promenade-bike.json": [
     {
       "item": "2fee40e5-f4ec-4e99-a9c9-c8d1fd803fd9",
-      "hash": "b45c63aa9440a0c18e81f7d0b0d5b1572eff2991836d0c6ac01dd26146b1377f",
+      "hash": "e3db99f075d8d939c151911654cb0268544b73253681fe45b640e6dfd3eaa92a",
       "type": "image"
     }
   ],
   "anymatix/train-window.json": [
     {
       "item": "7283f026-c703-4e05-bedd-d3a723def71e",
-      "hash": "3954469895891913edca3f12e1bc9fa235592e7f0e14ee126509b6264e29ef71",
+      "hash": "7f2ceeb1819b16e03294770fa6af0aac9e89f85abe7ea188b73b7990ab5dca7f",
       "type": "image"
     }
   ]

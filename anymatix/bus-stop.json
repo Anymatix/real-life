@@ -5,7 +5,7 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "A phone snapshot of a woman waiting at a rainy bus stop in the evening, earbuds in, holding a paper coffee cup, blurred headlights behind her, slightly tilted framing, everyday amateur photo.",
+          "immediate": "A phone snapshot of a young woman waiting at a rainy bus stop in the evening, earbuds in, holding a paper coffee cup, blurred headlights behind her, slightly tilted framing, everyday amateur photo.",
           "type": "text"
         }
       },
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795958746893,
+  "mtime": 1795851446208,
   "external": true,
   "sortMtime": 1795851400614
 }
